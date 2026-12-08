@@ -5,7 +5,7 @@
 
 10 years in data science and product, from enterprise data at Autodesk and 5 years at 6sense to heading data product and strategy at Pristine Data AI. Each product below comes with a study behind one of its product decisions.
 
-**Portfolio: [minihm.com](https://minihm.com)**
+**Portfolio: [minihm.com](https://minihm.com/gh)**
 
 ## Products
 

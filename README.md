@@ -1,4 +1,4 @@
-<a href="https://minihm.com"><picture>
+<a href="https://minihm.com/gh"><picture>
 <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png">
 <img src="assets/banner-light.png" alt="Min Ihm. Define problems with customers, build products with data. minihm.com" width="100%">
 </picture></a>
